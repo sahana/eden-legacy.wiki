@@ -1,4 +1,4 @@
-<h2 id="WhatisSahanaEden"><a class="wiki" href="http://eden.sahanafoundation.org/wiki/What">WHAT IS SAHANA EDEN?</a></h2>
+<h2 id="WhatisSahanaEden"><a class="wiki" href="https://github.com/sahana/eden/wiki/What-is-Sahana">WHAT IS SAHANA EDEN?</a></h2>
 <ul>
 	<li>Sahana Eden is an Open Source Humanitarian Platform which can be used to provide solutions for Disaster Management, Development, and Environmental Management sectors.</li>
 	<li>Open Source means that it is easily Customisable, Extensible and Free.</li>
